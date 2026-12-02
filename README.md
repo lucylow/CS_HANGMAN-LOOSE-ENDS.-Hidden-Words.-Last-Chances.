@@ -1,6 +1,6 @@
 # CS_HANGMAN: LOOSE ENDS. 
 
-##Hidden Words. Last Chances.
+## Hidden Words. Last Chances.
 
 ####### The Corporate Gatekeeper “I don't need to understand the code. I have people for that.”
 
