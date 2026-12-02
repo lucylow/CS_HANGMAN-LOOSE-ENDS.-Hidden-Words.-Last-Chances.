@@ -2,7 +2,7 @@
 
 ## Hidden Words. Last Chances.
 
-####### The Corporate Gatekeeper “I don't need to understand the code. I have people for that.”
+#### The Corporate Gatekeeper “I don't need to understand the code. I have people for that.”
 
 
 > **Learn computer science. Complete challenges. Earn your clearance.**
